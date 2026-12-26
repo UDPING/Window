@@ -1,0 +1,44 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Window</title>
+<defs>
+<linearGradient id="prompt" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1f4fa"/></linearGradient>
+<linearGradient id="cursor" x2="0" y2="1"><stop offset="0" stop-color="#ceff64"/><stop offset="1" stop-color="#b2fc2f"/></linearGradient>
+<path id="body" d="M512 100H619C727 100 781 100 831 131C855 146 878 169 893 193C924 243 924 297 924 405V619C924 727 924 781 893 831C878 855 855 878 831 893C781 924 727 924 619 924H405C297 924 243 924 193 893C169 878 146 855 131 831C100 781 100 727 100 619V405C100 297 100 243 131 193C146 169 169 146 193 131C243 100 297 100 405 100Z"/>
+</defs>
+<use xlink:href="#body" fill="#121315"/>
+<circle cx="254" cy="340" r="36.12" fill="url(#prompt)"/>
+<circle cx="340" cy="340" r="36.12" fill="url(#prompt)"/>
+<circle cx="426" cy="340" r="32.59" fill="#2e3033"/>
+<circle cx="512" cy="340" r="32.59" fill="#2e3033"/>
+<circle cx="598" cy="340" r="32.59" fill="#2e3033"/>
+<circle cx="684" cy="340" r="32.59" fill="#2e3033"/>
+<circle cx="770" cy="340" r="32.59" fill="#2e3033"/>
+<circle cx="254" cy="426" r="32.59" fill="#2e3033"/>
+<circle cx="340" cy="426" r="36.12" fill="url(#prompt)"/>
+<circle cx="426" cy="426" r="36.12" fill="url(#prompt)"/>
+<circle cx="512" cy="426" r="32.59" fill="#2e3033"/>
+<circle cx="598" cy="426" r="32.59" fill="#2e3033"/>
+<circle cx="684" cy="426" r="32.59" fill="#2e3033"/>
+<circle cx="770" cy="426" r="32.59" fill="#2e3033"/>
+<circle cx="254" cy="512" r="32.59" fill="#2e3033"/>
+<circle cx="340" cy="512" r="32.59" fill="#2e3033"/>
+<circle cx="426" cy="512" r="36.12" fill="url(#prompt)"/>
+<circle cx="512" cy="512" r="36.12" fill="url(#prompt)"/>
+<circle cx="598" cy="512" r="32.59" fill="#2e3033"/>
+<circle cx="684" cy="512" r="32.59" fill="#2e3033"/>
+<circle cx="770" cy="512" r="32.59" fill="#2e3033"/>
+<circle cx="254" cy="598" r="32.59" fill="#2e3033"/>
+<circle cx="340" cy="598" r="36.12" fill="url(#prompt)"/>
+<circle cx="426" cy="598" r="36.12" fill="url(#prompt)"/>
+<circle cx="512" cy="598" r="32.59" fill="#2e3033"/>
+<circle cx="598" cy="598" r="32.59" fill="#2e3033"/>
+<circle cx="684" cy="598" r="32.59" fill="#2e3033"/>
+<circle cx="770" cy="598" r="32.59" fill="#2e3033"/>
+<circle cx="254" cy="684" r="36.12" fill="url(#prompt)"/>
+<circle cx="340" cy="684" r="36.12" fill="url(#prompt)"/>
+<circle cx="426" cy="684" r="32.59" fill="#2e3033"/>
+<circle cx="512" cy="684" r="32.59" fill="#2e3033"/>
+<circle cx="598" cy="684" r="36.12" fill="url(#cursor)"/>
+<circle cx="684" cy="684" r="36.12" fill="url(#cursor)"/>
+<circle cx="770" cy="684" r="36.12" fill="url(#cursor)"/>
+</svg>
